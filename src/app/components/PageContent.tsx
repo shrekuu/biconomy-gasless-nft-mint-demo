@@ -168,7 +168,7 @@ export default function PageContent() {
 
       console.log('smartAccountsResponse', smartAccountsResponse);
 
-      return
+      
 
 
       const contract = new ethers.Contract(nftAddress, abi, provider);
